@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
-class IconsBar extends StatefulWidget {
-  const IconsBar({super.key});
+class MoodsBar extends StatefulWidget {
+  const MoodsBar({super.key});
 
   @override
-  State<IconsBar> createState() => _MoodSelectorState();
+  State<MoodsBar> createState() => _MoodSelectorState();
 }
 
-class _MoodSelectorState extends State<IconsBar> {
+class _MoodSelectorState extends State<MoodsBar> {
   int selectedIndex = 2;
 
   final List<Map<String, String>> moods = [
@@ -36,13 +36,13 @@ class _MoodSelectorState extends State<IconsBar> {
                 height: 64,
                 decoration: BoxDecoration(
                   color: isSelected
-                      ? Colors.blue[500]
+                      ? Colors.blue[400]
                       : Colors.blue[600],
                   borderRadius: BorderRadius.circular(16),
                   boxShadow: isSelected
                       ? [
                     BoxShadow(
-                      color: Colors.black.withOpacity(0.15),
+                      color: Colors.black.withValues(alpha: 0.15),
                       blurRadius: 8,
                       offset: Offset(0, 4),
                     )

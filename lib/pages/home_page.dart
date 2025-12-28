@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:mentalhealthui/widgets/icons_bar.dart';
+import 'package:mentalhealthui/widgets/moods_bar.dart';
 import 'package:mentalhealthui/widgets/top_bar.dart';
 import 'package:mentalhealthui/widgets/search_bar.dart';
 
@@ -20,6 +20,25 @@ class _HomepageState extends State<Homepage> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.blue[800],
+      bottomNavigationBar: BottomNavigationBar(
+        // backgroundColor: Colors.blue[700],
+        // selectedItemColor: Colors.white,
+        // unselectedItemColor: Colors.blue[200],
+        items: const [
+          BottomNavigationBarItem(
+            icon: Icon(Icons.home),
+            label: 'Home',
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.chat_bubble),
+            label: 'Chat',
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.person),
+            label: 'Profile',
+          ),
+        ],
+      ),
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(25.0),
@@ -43,7 +62,7 @@ class _HomepageState extends State<Homepage> {
                 ],
               ),
               SizedBox(height: 24),
-              IconsBar()
+              MoodsBar()
             ],
           ),
         ),
